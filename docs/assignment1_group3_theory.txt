@@ -1,0 +1,35 @@
+•What is the difference between the Linux kernel and the shell?
+Answer: the Linux kernel is the core of the operating system. It is the software that directly manages your computer's hardware (CPU, memory, hard drive, etc.). It handles things like: allocating memory to programs; managing which programs get to use the CPU; reading/writing files to disk and communicating with devices.
+
+The shell is a program that lets you interact with the kernel. It's basically a command-line interface where you type commands, and the shell translates those commands into instructions the kernel can understand and execute.
+
+•Explain the difference between an absolute path and a relative path with one example of each.
+Answer:  absolute path: The complete address from the root directory. It always starts with /
+Example: /home/beatriz/Documents/file.txt
+Relative path: The address from your current location. It doesn't start with /
+Example: If you're in /home/beatriz/, then Documents/file.txt is the relative path to the same file.
+
+
+•the CORE COMPONENTS OF LINUX?
+Answer: the core components of Linux are:
+
+1. Kernel
+The main boss that controls the hardware
+Manages memory, CPU, and devices
+
+2. Shell
+Where you type commands
+Your way to talk to the computer
+
+3. File System
+How files are organized and stored
+Everything lives under / (root)
+
+4. Programs/Utilities
+Basic tools like copy, move, list files
+Examples: ls, cp, cat
+
+
+
+
+

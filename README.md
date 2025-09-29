@@ -1,3 +1,11 @@
+# Assignment 1
+### Group 3
+Beatriz Hespanhol (200590098)
+Erandi Canafistula (200597545)
+Juliana Pivaro (200549834)  
+
+
+
 # Linux Assignment 1 – Template:
 This repo is just a "template" to be used by my students for the `**Linux Lab Assignment1**`.
 
